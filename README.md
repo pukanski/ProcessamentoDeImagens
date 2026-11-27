@@ -27,10 +27,10 @@ O projeto usa redes neurais convolucionais (CNNs) com transfer learning, fine-tu
 | **3ª Versão** | Fine-Tuning completo + TTA | **87,30%** | **86,75%** | **87,30%** | **86,86%** |
 
 #### Matriz de Confusão da 3ª Versão
-![Matriz de Confusão](imagens/Matriz%20de%20Confusão.png)
+![Matriz de Confusão](Imagens/matriz-de-confusao.png)
 
 #### Gráficos de Treinamento da 3ª Versão
-![Gráficos de Treinamento](imagens/Gráficos.png)
+![Gráficos de Treinamento](Imagens/graficos.png)
 
 
 ## Instruções de Uso
