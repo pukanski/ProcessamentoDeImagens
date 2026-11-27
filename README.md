@@ -8,7 +8,7 @@
 - **Notebook:** https://colab.research.google.com/drive/1hhA4fmLGbcAtmiPsXNvP0t34jD2rp8c3?usp=sharing
 - **Dataset Utilizado (Galaxy10 DECaLS):** https://zenodo.org/records/10845026
 - **Repositório:** https://github.com/pukanski/ProcessamentoDeImagens
-- **Vídeo da Apresentação**:  
+- **Vídeo da Apresentação**: https://drive.google.com/file/d/1SCgzvBgPtUNdV3bTzMryjjNe4SzJvSsS/view?usp=sharing
 
 ## Abordagem
 O projeto usa redes neurais convolucionais (CNNs) com transfer learning, fine-tuning em duas fases e test-time augmentation (TTA) pra classificar imagens astronômicas de galáxias em 10 classes morfológicas distintas.
