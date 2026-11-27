@@ -4,8 +4,10 @@
 - Gustavo Pukanski Schatzmann
 
 ## Links
-- **Repositório:** https://github.com/pukanski/ProcessamentoDeImagens
+
+- **Notebook:** https://colab.research.google.com/drive/1hhA4fmLGbcAtmiPsXNvP0t34jD2rp8c3?usp=sharing
 - **Dataset Utilizado (Galaxy10 DECaLS):** https://zenodo.org/records/10845026
+- **Repositório:** https://github.com/pukanski/ProcessamentoDeImagens
 - **Vídeo da Apresentação**:  
 
 ## Abordagem
